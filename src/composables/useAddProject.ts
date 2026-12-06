@@ -3,7 +3,7 @@ import type { ProjectForm } from "@/types/projects";
 
 export const useAddProject = () => {
   const fnAddProject = (project: ProjectForm) => {
-    return console.log("Project added:", project);
+    return project; // console.log("Project added:", project);
   };
 
   return { fnAddProject };

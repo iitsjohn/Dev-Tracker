@@ -17,7 +17,7 @@ const activeProjectsList = computed(() => {
   return storedProjects;
 });
 
-console.log(activeProjectsList);
+// console.log(activeProjectsList);
 
 onMounted(() => {
   // useStorage("my-store", { test: projectList });
