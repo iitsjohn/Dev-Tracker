@@ -6,19 +6,19 @@ export const projectList: Project[] = [
     name: "project_name_1",
     devs: [
       {
-        name: "dev_name_1",
+        name: "Alex Morgan",
         initials: "DN",
-        image: "maykid24x",
+        image: "placeholder",
       },
       {
-        name: "dev_name_2",
+        name: "Sam Rivera",
         initials: "DN",
-        image: "maykid24x",
+        image: "placeholder",
       },
       {
-        name: "dev_name_3",
+        name: "Taylor Kim",
         initials: "DN",
-        image: "maykid24x",
+        image: "placeholder",
       },
     ],
     description: ["description1A", "description1B", "description1C"],
@@ -31,14 +31,14 @@ export const projectList: Project[] = [
     name: "project_name_2",
     devs: [
       {
-        name: "dev_name_1",
+        name: "Jordan Lee",
         initials: "DN",
-        image: undefined,
+        image: "placeholder",
       },
       {
-        name: "dev_name_2",
+        name: "Casey Patel",
         initials: "DN",
-        image: undefined,
+        image: "placeholder",
       },
     ],
     description: ["description2A", "description2B"],
@@ -51,9 +51,9 @@ export const projectList: Project[] = [
     name: "project_name_3",
     devs: [
       {
-        name: "dev_name_1",
+        name: "Riley Chen",
         initials: "DN",
-        image: undefined,
+        image: "placeholder",
       },
     ],
     description: ["description3A"],
@@ -66,14 +66,14 @@ export const projectList: Project[] = [
     name: "project_name_4",
     devs: [
       {
-        name: "dev_name_1",
+        name: "Morgan Diaz",
         initials: "DN",
-        image: undefined,
+        image: "placeholder",
       },
       {
-        name: "dev_name_2",
+        name: "Jamie Park",
         initials: "DN",
-        image: undefined,
+        image: "placeholder",
       },
     ],
     description: ["description4A", "description4B"],

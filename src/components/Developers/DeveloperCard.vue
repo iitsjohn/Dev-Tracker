@@ -11,7 +11,7 @@ const props = defineProps<{
 <template>
   <div class="flex items-center justify-between rounded-2xl bg-white p-6 text-sm font-semibold">
     <div class="flex items-center gap-3">
-      <img src="/developers/maykid24x.png" class="size-10 rounded-full" />
+      <img src="/developer-placeholder.svg" class="size-10 rounded-full" alt="" />
       <div>
         <h2 class="text-191c1e">{{ props.developers.name }}</h2>
         <p class="text-505f76">{{ props.developers.role }}</p>

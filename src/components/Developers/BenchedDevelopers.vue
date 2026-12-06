@@ -7,17 +7,25 @@ import type { DevStatus } from "@/types/devs.ts";
 // data
 const benchedDevelopers: DevStatus[] = [
   {
-    id: 1,
-    name: "Jane Doe",
+    id: 5,
+    name: "Casey Patel",
     role: "Backend",
     projectStatus: null,
     projectName: null,
     deployed: false,
   },
   {
-    id: 2,
-    name: "John Smith",
+    id: 6,
+    name: "Riley Chen",
     role: "Frontend",
+    projectStatus: null,
+    projectName: null,
+    deployed: false,
+  },
+  {
+    id: 7,
+    name: "Morgan Diaz",
+    role: "Fullstack",
     projectStatus: null,
     projectName: null,
     deployed: false,

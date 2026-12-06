@@ -43,12 +43,6 @@ const navItems = [
     icon: IconTeam,
     route: "/developers",
   },
-  {
-    label:
-      "laksdnklaskldasdlkaskdklasdasdalsdklasdkalskdmkasmlkdmaklsmdklamskldmaklmkldaskldmklasmkl",
-    icon: IconLayers,
-    route: "/",
-  },
 ];
 </script>
 
@@ -81,12 +75,12 @@ const navItems = [
       </RouterLink>
     </nav>
 
-    <button
+    <RouterLink
+      to="/login"
       class="hover:bg-191c1e/10 mt-auto flex w-full items-center gap-3 rounded-xl p-3"
-      @click="console.log('Login Clicked')"
     >
       <IconLogin icon-class="min-w-6" />
       <span v-if="props.toggleMenu" class="truncate"> Login </span>
-    </button>
+    </RouterLink>
   </aside>
 </template>

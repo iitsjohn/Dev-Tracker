@@ -60,7 +60,7 @@ const toggle = () => {
 </script>
 
 <template>
-  <div class="card flex justify-center">
+  <div class="card">
     <!-- <Button label="Show" @click="visible = true" /> -->
     <!-- <div>
       <img
@@ -73,10 +73,10 @@ const toggle = () => {
 
     <!-- useAddProject().fnAddProject(props?.projects) -->
     <button
-      class="border-c3c6d7 text-191c1e hover:bg-c3c6d7/10 ml-auto rounded-full border px-4 py-2 text-sm font-medium transition-colors duration-200"
+      class="border-004ac6 bg-004ac6 flex size-5 items-center justify-center rounded-sm border text-sm leading-none font-medium text-white transition-colors duration-200"
       @click="toggle"
     >
-      Add Project
+      +
     </button>
 
     <Dialog
@@ -122,7 +122,7 @@ const toggle = () => {
               class="bg-004ac6/10 flex size-8 items-center justify-center overflow-hidden rounded-full border-4 border-white"
             >
               <template v-if="dev.image">
-                <img :src="`/developers/${dev.image}.png`" :alt="dev.name" />
+                <img :src="dev.image === 'placeholder' ? '/developer-placeholder.svg' : `/developers/${dev.image}.png`" :alt="dev.name" />
               </template>
               <template v-else>
                 <p class="text-xs font-semibold">{{ dev.initials }}</p>

@@ -128,7 +128,7 @@ const fnSubmit = () => {
               class="bg-004ac6/10 flex size-8 items-center justify-center overflow-hidden rounded-full border-4 border-white"
             >
               <template v-if="dev.image">
-                <img :src="`/developers/${dev.image}.png`" :alt="dev.name" />
+                <img :src="dev.image === 'placeholder' ? '/developer-placeholder.svg' : `/developers/${dev.image}.png`" :alt="dev.name" />
               </template>
               <template v-else>
                 <p class="text-xs font-semibold">{{ dev.initials }}</p>

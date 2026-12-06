@@ -8,7 +8,7 @@ import type { DevStatus } from "@/types/devs.ts";
 const activeDevelopers: DevStatus[] = [
   {
     id: 1,
-    name: "Maykid",
+    name: "Alex Morgan",
     role: "Frontend",
     projectStatus: "In Progress",
     projectName: "Project Alpha",
@@ -16,10 +16,26 @@ const activeDevelopers: DevStatus[] = [
   },
   {
     id: 2,
-    name: "Jane Doe",
+    name: "Sam Rivera",
     role: "Backend",
     projectStatus: "Overdue",
     projectName: "Project Beta",
+    deployed: true,
+  },
+  {
+    id: 3,
+    name: "Taylor Kim",
+    role: "Fullstack",
+    projectStatus: "In Progress",
+    projectName: "Project Atlas",
+    deployed: true,
+  },
+  {
+    id: 4,
+    name: "Jordan Lee",
+    role: "DevOps",
+    projectStatus: "In Progress",
+    projectName: "Project Orbit",
     deployed: true,
   },
 ];
