@@ -6,7 +6,7 @@ import IconDashboard from "../icons/IconDashboard.vue";
 import IconHome from "../icons/IconHome.vue";
 import IconProjects from "../icons/IconProjects.vue";
 import IconTeam from "../icons/IconTeam.vue";
-import IconLayers from "../icons/IconLayers.vue";
+// import IconLayers from "../icons/IconLayers.vue";
 
 // props
 const props = defineProps<{

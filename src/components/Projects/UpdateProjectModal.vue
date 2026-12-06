@@ -54,7 +54,7 @@ const form = ref<ProjectForm>({
 // ]);
 
 // functions
-const fnEdit = (id: number, name: string) => {
+const fnEdit = (/* id: number, name: string */) => {
   visible.value = true;
   // console.log(id, name);
 };

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from "vue";
-import type { Project, ProjectForm } from "@/types/projects";
-import { useStorage } from "@vueuse/core";
+import type { /* Project, */ ProjectForm } from "@/types/projects";
+// import { useStorage } from "@vueuse/core";
 import InputText from "primevue/inputtext";
 import Textarea from "primevue/textarea";
 import DatePicker from "primevue/datepicker";
@@ -44,7 +44,7 @@ const form = ref<ProjectForm>({
 // functions
 const fnAddProject = () => {
   try {
-    const storedProjects = useStorage("stored-projects", []);
+    // const storedProjects = useStorage("stored-projects", []);
     // TO DO: Fix form payload error
     // storedProjects.value.push(form.value);
     // useAddProject().fnAddProject(form.value);
