@@ -21,7 +21,8 @@ const items = ref([
   {
     label: "Edit",
     icon: "pi pi-refresh",
-    command: () => fnEdit(props.project.id, props.project.name),
+    command: () => fnEdit(),
+    // props.project.id, props.project.name
   },
 ]);
 
